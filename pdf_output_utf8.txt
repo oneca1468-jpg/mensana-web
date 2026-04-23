@@ -1,0 +1,1419 @@
+﻿Warning: Setting up fake worker.
+Warning: TT: undefined function: 32
+Warning: TT: undefined function: 32
+                                                           
+Qualquer decis├úo que contradiga este documento, atualiza primeiro o documento. 
+Este documento ├® a fonte ├║nica de verdade do website. 
+Vers├úo 1.0  ┬À  Abril 2026 
+Arquitetura ┬À Design System ┬À Copy Deck ┬À Backend ┬À SEO ┬À GDPR 
+ 
+Documento t├®cnico completo para constru├º├úo em Antigravity
+ 
+& Build Plan
+ 
+Website Specification
+ 
+MENSANA
+----------------Page (0) Break----------------
+21. SEO, meta tags e Open Graph                                                                                                           34 
+PARTE VI ÔÇö   LAUNCH E P├ôS-LAUNCH 
+20. Email transacional e newsletter                                                                                                        33 
+19. Supabase schema e queries                                                                                                               31 
+18. Forms, valida├º├úo e submiss├úo                                                                                                           30 
+PARTE V ÔÇö   BACKEND E OPERA├ç├òES 
+17. P├íginas legais                                                                                                                                       28 
+16. Seguran├ºa e privacidade                                                                                                                    27 
+15. Manifesto                                                                                                                                              26 
+14. Design Partners                                                                                                                                    24 
+13. Para psic├│logos                                                                                                                                    22 
+12. Homepage                                                                                                                                             19 
+PARTE IV ÔÇö   P├üGINAS (COPY + SPEC) 
+11. Componentes base                                                                                                                              16 
+10. Grid, espa├ºamento e breakpoints                                                                                                     15 
+9. Tipografia e escala modular                                                                                                                 14 
+8. Paleta de cores e tokens                                                                                                                       13 
+PARTE III ÔÇö  DESIGN SYSTEM 
+7. Data models e tipos TypeScript                                                                                                           11 
+6. Sitemap e routing                                                                                                                                  10 
+5. Estrutura do projeto e conven├º├Áes                                                                                                       9 
+4. Stack t├®cnico (decis├Áes e justifica├º├Áes)                                                                                                7 
+PARTE II ÔÇö  ARQUITETURA T├ëCNICA 
+3. Princ├¡pios de design e tom de voz                                                                                                         5 
+2. Audi├¬ncias e jornadas-alvo                                                                                                                     4 
+1. Contexto e objetivos do website                                                                                                           3 
+PARTE I ÔÇö   PROJECT BRIEF 
+ 
+├ìndice
+----------------Page (1) Break----------------
+                                                           
+26. Sequ├¬ncia de build (sprint plan)                                                                                                       39 
+25. Pre-launch checklist                                                                                                                            38 
+24. Performance budget                                                                                                                           37 
+23. GDPR, cookie consent e consentimento                                                                                         36 
+22. Analytics com Plausible                                                                                                                      35 
+----------------Page (2) Break----------------
+ÔÇó    Investidores e angels curiosos. V├úo encontrar o site via LinkedIn; querem ver o tom e o pensamento. 
+Audi├¬ncias terci├írias (n├úo desenhar para, mas n├úo afastar) 
+para validar seriedade antes de aceitarem uma call. 
+Perfil: psic├│logos seniores, investigadores universit├írios, outros founders em digital health. Visitam o site 
+Audi├¬ncia secund├íria: potenciais co-fundadores e advisors 
+design partners                                         partners                               estruturado. 
+J3 ┬À Viu teu Post #10 de abertura de        Landing /design-                   Ler crit├®rios, ver benef├¡cios, aplicar via form 
+partner. 
+partilhado por colega 
+Homepage                           ver detalhe. Se muito convicto, aplica como design 
+J2 ┬À Chegou via post LinkedIn 
+Scroll completo. Se gostar, vai a /para-psicologos 
+link                                                             direto                                   clica ÔÇÿQuero conversarÔÇÖ e preenche form. 
+J1 ┬À Recebeu DM no LinkedIn com            Homepage via link                Ler hero + scan sec├º├úo ÔÇÿcomo funcionaÔÇÖ. Se gostar, 
+Jornada do psic├│logo                              Ponto de entrada              A├º├úo esperada 
+segundos para decidir se fica ou sai. 
+mental, com experi├¬ncia de ter visto colegas a serem vendidos a m├ís ferramentas. Disp├Áe de 30 -60 
+Perfil: 30-55 anos, pr├ítica cl├¡nica ativa (privada ou institucional), c├®tico/a por defeito face a tech de sa├║de 
+Audi├¬ncia prim├íria: psic├│logo/a licenciado/a em Portugal 
+ 
+2. Audi├¬ncias e jornadas-alvo
+ÔÇó    N├úo ├® uma pitch deck online. Investidores nunca s├úo p├║blico prim├írio. 
+ÔÇó    N├úo ├® um blog, pelo menos at├® ao m├¬s 3. Se n├úo tens 10 artigos prontos, blog vazio destr├│i credibilidade.  
+ÔÇó    N├úo ├® uma brochure corporate. N├úo tem ÔÇÿAbout usÔÇÖ, ÔÇÿOur valuesÔÇÖ, ÔÇÿTeamÔÇÖ. 
+ÔÇó    N├úo ├® funil de vendas B2C. Ningu├®m compra nada no site. 
+O que o site N├âO ├® e n├úo deve virar 
+amanh├ú: auth, roles, dashboards, j├í pensados do dia zero. N├úo se refaz no m├¬s 6.  
+ÔÇó    E1 ┬À Infraestrutura para o design partner portal futuro. O site de hoje ├® o esqueleto do produto de 
+Objetivo estrat├®gico (o que o site torna poss├¡vel depois) 
+Activo de marketing independente do LinkedIn e do seu algoritmo. 
+ÔÇó    F3 ┬À Lista de email pr├│pria. Newsletter mensal para quem quer acompanhar sem ainda se comprometer. 
+dados m├¡nimos (nome, email, contexto de pr├ítica, raz├úo do interesse). 
+ÔÇó    F2 ┬À Capta├º├úo de conversas com psic├│logos. Formul├írio de aplica├º├úo para conversa de 30 minutos, com 
+de, em 60 segundos, transmitir ÔÇÿeste tipo ├® s├®rio, n├úo est├í a vender, est├í a construirÔÇÖ. 
+ÔÇó    F1 ┬À Credibilidade de cold outreach. Quando mandas DM no LinkedIn ou email cold, o link para o site tem 
+Objetivos funcionais (os tr├¬s que o site existe para cumprir) 
+ou arquitetura tem de servir pelo menos um destes quatro objetivos. 
+O website do Mensana tem tr├¬s objetivos funcionais e um objetivo estrat├®gico. Cada decis├úo de design, copy 
+ 
+1. Contexto e objetivos do website
+ 
+Parte I ÔÇö  Project Brief
+----------------Page (3) Break----------------
+                                                           
+ÔÇó    Superlativos sem prova (ÔÇÿa melhorÔÇÖ, ÔÇÿa ├║nicaÔÇÖ, ÔÇÿl├¡derÔÇÖ). 
+ÔÇó    Emojis em qualquer sec├º├úo que n├úo seja CTA. 
+ÔÇó    ÔÇÿAlimentado por IAÔÇÖ (a IA ├® meio, n├úo atributo de venda). 
+ÔÇó    ÔÇÿTransforma a tua pr├íticaÔÇÖ (promessa oca). 
+ÔÇó    ÔÇÿRevolucion├írioÔÇÖ, ÔÇÿdisruptivoÔÇÖ, ÔÇÿgame-changerÔÇÖ, ÔÇÿnext-genÔÇÖ. 
+Tom de voz ÔÇö  o que Mensana nunca escreve 
+que ÔÇÿComing soonÔÇÖ. 
+ÔÇó    Com cicatriz: reconhecer d├║vidas, limites, coisas por fazer. ÔÇÿAinda n├úo temos produto.ÔÇÖ ├® mais forte do 
+ÔÇó    Sem jarg├úo: nunca ÔÇÿparadigm-shifting AI-powered platformÔÇÖ. Sempre ÔÇÿespa├ºo entre sess├ÁesÔÇÖ. 
+ÔÇó    Direto: frases curtas. Cada frase numa linha quando for importante. 
+ÔÇó    Espec├¡fico: ÔÇÿ10 minutos perdidos a recuperar contextoÔÇÖ, n├úo ÔÇÿtempo desperdi├ºadoÔÇÖ. 
+ÔÇó    Humilde: ÔÇÿestou a construirÔÇÖ, n├úo ÔÇÿestamos a revolucionarÔÇÖ. 
+Tom de voz ÔÇö  o que ├® Mensana a escrever 
+mobile. 
+ÔÇó    P5 ┬À Mobile-first mas respeitando desktop. Psic├│logos leem no computador entre sess├Áes. N├úo ├® s├│ 
+ÔÇó    P4 ┬À Tipografia > imagens. Imagens de stock empobrecem qualquer healthtech. Texto bem tratado, sim.  
+resto serve essa decis├úo. 
+ÔÇó    P3 ┬À Uma p├ígina, uma ideia. Cada p├ígina tem uma decis├úo central que o visitante tem de tomar. Tudo o 
+Ningu├®m ├® enganado. 
+ÔÇó    P2 ┬À Transpar├¬ncia radical. Mostrar o estado real da constru├º├úo (marcos feitos, em curso, planeados). 
+de lifestyle. 
+ÔÇó    P1 ┬À Respeito cl├¡nico acima de tudo. Palavras, cores e imagens remetem para cl├¡nica s├®ria, nunca para app 
+Cinco princ├¡pios de design 
+ 
+3. Princ├¡pios de design e tom de voz
+ÔÇó    Familiares de pacientes. V├úo querer perceber se ├® para eles. Dizer claramente que n├úo ├®. 
+ÔÇó    Jornalistas de sa├║de mental. V├úo querer a hist├│ria. Dar-lhes contacto direto num footer. 
+----------------Page (4) Break----------------
+mensana-web/
+ 
+Estrutura de pastas 
+ 
+5. Estrutura do projeto e conven├º├Áes
+ÔÇó    Webflow/Framer (no-code): bloqueia evolu├º├úo para produto real. 
+ÔÇó    Posthog: poderoso mas complexo e com cookies. Plausible chega. 
+ÔÇó    Stripe: n├úo h├í pagamento nos primeiros 6 meses. Adicionar quando houver produto pago. 
+ÔÇó    Clerk (auth): pago, vendor lock. Supabase Auth j├í vem inclu├¡do e ├® EU. 
+ÔÇó    Sanity/Contentful/Strapi (CMS): overkill. Copy fica em MDX no repo. Revis├úo via PR. 
+Raz├Áes para N├âO usar certas coisas populares 
+mesmo que s├│ PT ative. 
+i18n infra                  next-intl                       3+ 
+Preparar estrutura PT/EN desde dia 1, 
+Vercel 
+CDN / Images                                                ÔÇö                      Otimiza├º├úo autom├ítica. AVIF/WebP. 
+Next/Image + 
+mensana.health (defensivo). 
+Dom├¡nio                    mensana.pt                 ÔÇö  
+.pt assinala foco nacional. Registar tamb├®m 
+PR. 
+Hosting                      Vercel (Hobby)            ÔÇö  
+Free, edge network, preview deploys por 
+100% EU. 
+Analytics                   Plausible                      EU cloud 
+Sem cookies = sem banner. Ôé¼9/m├¬s. Dados 
+servidores UE. 
+Newsletter                Mailerlite                     ÔÇö  
+Plano gr├ítis at├® 1k subs, GDPR-compliant, 
+emails/m├¬s gr├ítis. 
+Email                         Resend                         latest 
+Transacional, DKIM/SPF autom├íticos, 3000 
+auth futura. Free tier at├® 500MB. 
+Backend / DB            Supabase                     latest 
+Postgres em Frankfurt/Londres (EU), RLS, 
+Zod                              3.23+                DX do mercado. 
+Forms 
+React Hook Form +      7.51+ /               Type-safe, valida├º├úo declarativa, melhor 
+excessivo. 
+Anima├º├úo                  Framer Motion            11+ 
+Micro-intera├º├Áes subtis. Nada de parallax 
+est├®tico neutro. 
+Icons                          Lucide React                0.383+ 
+Consistente com shadcn, tree-shakeable, 
+Controlo total, ownership total. 
+Componentes           shadcn/ui                    latest 
+N├úo ├® depend├¬ncia ÔÇö  ├® c├│digo copiado. 
+CSS-in-JS. 
+Styling                       Tailwind CSS                3.4+ 
+Utility-first, design tokens, sem runtime 
+compila com any. 
+Linguagem                TypeScript                   5.4+ 
+Strict mode desde dia zero. Healthtech n├úo 
+Router)                                                 native. Pipeline para produto real depois. 
+Framework                                                    14.2+ 
+Next.js (App                                              RSC, file routing, edge runtime, Vercel-
+Camada                    Tecnologia                  Vers├úo             Justifica├º├úo 
+tem justifica├º├úo. 
+Stack escolhido ├® opinionado, alinhado com healthtech EU, future-proof para produto real. Cada escolha 
+ 
+4. Stack t├®cnico (decis├Áes e justifica├º├Áes)
+ 
+Parte II ÔÇö  Arquitetura t├®cnica
+----------------Page (5) Break----------------
+ÔÇó    Server Components por defeito. Client Components apenas com ÔÇÿuse clientÔÇÖ expl├¡cito no topo. 
+ÔÇó    Imports absolutos via alias @/ (configurado no tsconfig). 
+ÔÇó    Strict TypeScript. Zero any. Zero @ts-ignore. 
+ÔÇó    Export default apenas em page.tsx e layout.tsx. Em componentes, named exports. 
+ÔÇó    Componentes em PascalCase, ficheiros em kebab-case para routes, PascalCase para components. 
+Conven├º├Áes de c├│digo 
+ÔööÔöÇÔöÇ package.json
+ 
+Ôö£ÔöÇÔöÇ tsconfig.json                    # strict: true
+ 
+Ôö£ÔöÇÔöÇ tailwind.config.ts
+ 
+Ôö£ÔöÇÔöÇ next.config.mjs
+ 
+Ôö£ÔöÇÔöÇ .env.example                     # commited (sem secrets)
+ 
+Ôö£ÔöÇÔöÇ .env.local                        # gitignored
+ 
+Ôöé   ÔööÔöÇÔöÇ fonts/                       # self  -hosted woff2
+ 
+Ôöé   Ôö£ÔöÇÔöÇ og-default.png               # 1200x630
+ 
+Ôöé   Ôö£ÔöÇÔöÇ favicon.ico
+ 
+Ôö£ÔöÇÔöÇ public/
+ 
+Ôöé       ÔööÔöÇÔöÇ index.ts
+ 
+Ôöé   ÔööÔöÇÔöÇ types/
+ 
+Ôöé   Ôöé   ÔööÔöÇÔöÇ seguranca.mdx
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ manifesto.mdx
+ 
+Ôöé   Ôö£ÔöÇÔöÇ content/
+ 
+Ôöé   Ôöé   ÔööÔöÇÔöÇ utils.ts                 # cn() helper
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ schemas.ts               # Zod schemas
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ resend.ts
+ 
+Ôöé   Ôöé   Ôöé   ÔööÔöÇÔöÇ server.ts
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ client.ts
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ supabase/
+ 
+Ôöé   Ôö£ÔöÇÔöÇ lib/
+ 
+Ôöé   Ôöé   ÔööÔöÇÔöÇ forms/                    # ContactForm, NewsletterForm
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ sections/                # Hero, Problem, HowItWorks...
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ layout/                  # Header, Footer, Nav
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ ui/                      # shadcn primitives
+ 
+Ôöé   Ôö£ÔöÇÔöÇ components/
+ 
+Ôöé   Ôöé   ÔööÔöÇÔöÇ sitemap.ts
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ layout.tsx               # Root layout (fonts, analytics)
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ globals.css
+ 
+Ôöé   Ôöé   Ôöé   ÔööÔöÇÔöÇ newsletter/route.ts
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ design -partner/route.ts
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ contacto/route.ts    # POST form psic├│logo
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ api/
+ 
+Ôöé   Ôöé   Ôöé       ÔööÔöÇÔöÇ cookies /page.tsx
+ 
+Ôöé   Ôöé   Ôöé       Ôö£ÔöÇÔöÇ termos/page.tsx
+ 
+Ôöé   Ôöé   Ôöé       Ôö£ÔöÇÔöÇ privacidade/page.tsx
+ 
+Ôöé   Ôöé   Ôöé   ÔööÔöÇÔöÇ legal/
+ 
+Ôöé   Ôöé   Ôöé   Ôöé   ÔööÔöÇÔöÇ page.tsx
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ seguranca/
+ 
+Ôöé   Ôöé   Ôöé   Ôöé   ÔööÔöÇÔöÇ page.tsx
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ manifesto/
+ 
+Ôöé   Ôöé   Ôöé   Ôöé   ÔööÔöÇÔöÇ page.tsx
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ design -partners/
+ 
+Ôöé   Ôöé   Ôöé   Ôöé   ÔööÔöÇÔöÇ page.tsx
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ para -psicologos/
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ page.tsx             # Homepage /
+ 
+Ôöé   Ôöé   Ôöé   Ôö£ÔöÇÔöÇ layout.tsx           # Header + Footer
+ 
+Ôöé   Ôöé   Ôö£ÔöÇÔöÇ (marketi ng)/             # Grupo de rotas marketing
+ 
+Ôöé   Ôö£ÔöÇÔöÇ app/
+ 
+Ôö£ÔöÇÔöÇ src/
+ 
+----------------Page (6) Break----------------
+  consentimentoNewsletter?: boolean;
+ 
+  consentimentoContacto: boolean;
+ 
+  mensagem?: string;
+ 
+  razao: ContactReason;
+ 
+  contexto: PracticeContext;
+ 
+  email: string;
+ 
+  nome: string;
+ 
+export interface ContactFormData {
+ 
+ 
+  | 'outro';
+ 
+  | 'investigacao'
+ 
+  | 'co-fundador'
+ 
+  | 'design-partner'
+ 
+  | 'interessado-usar'
+ 
+  | 'cetico'
+ 
+  | 'curiosidade'
+ 
+export type ContactReason =
+ 
+ 
+  | 'outro';
+ 
+  | 'comunitario'
+ 
+  | 'academico'
+ 
+  | 'organizacional'
+ 
+  | 'clinico-institucional'
+ 
+  | 'clinico-privado'
+ 
+export type PracticeContext =
+ 
+src/types/index.ts (tipos de dom├¡nio) 
+ 
+7. Data models e tipos TypeScript
+Mensana 
+/legal/cookies                legal/cookies/page.tsx           Server                                                                     0.3 
+Pol├¡tica de cookies ┬À 
+Mensana 
+/legal/termos                 legal/termos/page.tsx            Server                                                                     0.3 
+Termos e condi├º├Áes ┬À 
+Mensana 
+/legal/privacidade         legal/privacidade/page.tsx    Server                                                                     0.3 
+Pol├¡tica de privacidade ┬À 
+cl├¡nicos 
+/seguranca                     seguranca/page.tsx                Server (MDX)      Como tratamos dados                 0.7 
+Seguran├ºa e privacidade ┬À 
+construir o Mensana 
+/manifesto                     manifesto/page.tsx                Server (MDX)                                                         0.7 
+Manifesto ┬À Porque estou a 
+Mensana 
+/design-partners            design-partners/page.tsx       Server                 para co-construir o                      0.8 
+Design Partners ┬À 10 slots 
+para qu├¬ 
+/para-psicologos            para-psicologos/page.tsx       Server                 Como funciona, para quem,      0.9 
+Mensana para psic├│logos ┬À 
+Portugal 
+/                                      (marketing)/page.tsx             Server                 digital para psic├│logos em          1.0 
+Mensana ┬À Infraestrutura 
+sitemap 
+Rota                                Ficheiro                                  Server/Client    Meta title 
+Prioridade 
+ 
+6. Sitemap e routing
+ÔÇó    Estilo: prettier + eslint com config padr├úo Next. Pre-commit hook via husky. 
+----------------Page (7) Break----------------
+                                                           
+}
+ 
+  consentimentoRGPD: boolean;
+ 
+  origem: 'homepage' | 'manifesto' | 'outro';
+ 
+  email: string;
+ 
+export interface NewsletterSubscription {
+ 
+ 
+}
+ 
+  consentimentoDados: boolean;
+ 
+  consentimentoContacto: boolean;
+ 
+  disponibilidade: string;    // 'imediata' | '1-mes' | '3-meses'
+ 
+  dealbreaker: string;        // 200-500 char
+ 
+  motivacao: string;          // 500-1500 char
+ 
+  cidade: string;
+ 
+  contexto: PracticeContext;
+ 
+  pacientesAtivos: number;
+ 
+  anosPratica: number;
+ 
+  cedulaOPP: string;          // n┬║ c├®dula profissional
+ 
+  telefone?: string;
+ 
+  email: string;
+ 
+  nome: string;
+ 
+export interface DesignPartnerApplication {
+ 
+ 
+}
+ 
+----------------Page (8) Break----------------
+text-base                        16px / 1rem                    1.6                       Corpo padr├úo 
+text-sm                           14px / 0.875rem             1.5                       Notas, labels, texto secund├írio  
+text-xs                             12px / 0.75rem               1.4                       Legal, captions 
+Token                             Tamanho                       Line height         Uso t├¡pico 
+Escala modular (base 16px, ratio 1.25) 
+ÔÇó    JetBrains Mono (c├│digo, tabular) ÔÇö  400. Self-hosted. Apenas em tabelas t├®cnicas. 
+ÔÇó    Crimson Text (display, t├¡tulos grandes) ÔÇö  400, 600, italic. Self-hosted. 
+ÔÇó    Inter (corpo, UI) ÔÇö  400, 500, 600, 700, 800. Self-hosted via next/font/google. 
+Fam├¡lias 
+ 
+9. Tipografia e escala modular
+}
+ 
+  },
+ 
+    'gray-warm': { DEFAULT: '#555C66' },
+ 
+    ink: { DEFAULT: '#1A202C' },
+ 
+    accent: { DEFAULT: '#D7EEF0' },
+ 
+    cream: { DEFAULT: '#FAF7F2', 100: '#FAF7F2' },
+ 
+    teal: { DEFAULT: '#0E7C86', 500: '#0E7C86', 300: '#7DD3DF' },
+ 
+    navy: { DEFAULT: '#0B2E4F', 900: '#0B2E4F', 800: '#1A3E5F' },
+ 
+  colors: {
+ 
+extend: {
+ 
+Tokens Tailwind (tailwind.config.ts ÔÇö  extend) 
+ÔÇó    Navy como background ocorre 1-2 vezes no m├íximo por p├ígina (hierarquia preservada).  
+ÔÇó    Cream ├® o background dominante. Branco marca sec├º├Áes especiais (Problema, CTAs).  
+ÔÇó    Accent apenas em elementos pequenos (pills, icons bg). Nunca em backgrounds de sec├º├úo inteira.  
+ÔÇó    Navy nunca aparece sobre teal, e vice-versa ÔÇö  contraste insuficiente. 
+Regras de uso 
+--success                   Valida├º├úo                  #2F7D32        Estados de sucesso, checkmarks 
+--danger                    Alerta cl├¡nico             #B02A2A        Erros de formul├írio, warnings cr├¡ticos 
+--stone-200               Separadores              #E7E5E4         Bordas e divisores 
+--gray-warm              Cinza quente             #555C66         Texto secund├írio, descri├º├Áes 
+azulada 
+--ink                                                             #1A202C        Texto de corpo principal 
+Tinta preta-
+--white                      Branco puro              #FFFFFF          Cards, sec├º├Áes de contraste 
+--cream                     Creme base               #FAF7F2         Background global 
+--accent                     Accent suave             #D7EEF0        Backgrounds de pills, cards destacados 
+--teal-soft                  Teal suave                 #7DD3DF       Badges, ilustra├º├Áes decorativas 
+--teal                         Teal cl├¡nico                #0E7C86         Acentos, hover, destaques cl├¡nicos 
+--navy                        Navy profundo          #0B2E4F         T├¡tulos, CTAs prim├írias, texto enf├ítico 
+Token                       Nome                        Hex                Uso 
+Cores principais (tokens) 
+ 
+8. Paleta de cores e tokens
+ 
+Parte III ÔÇö  Design System
+----------------Page (9) Break----------------
+Label                               ÔÇö                                           Todos os forms 
+Checkbox                        ÔÇö                                           Consentimentos RGPD 
+Select                              ÔÇö                                           Contexto de pr├ítica, origem 
+Textarea                         ÔÇö                                           Campos de motiva├º├úo 
+Input                               text, email, tel                      Todos os forms 
+ghost, link 
+Button                                                                          CTAs em todas p├íginas 
+primary, secondary, 
+Componente                 Variantes                             Uso 
+Invent├írio de componentes (a construir via shadcn/ui ou ├á m├úo) 
+ 
+11. Componentes base
+ÔÇó    Entre bullets: space-y-3 (12px). 
+ÔÇó    Entre par├ígrafos: space-y-6 (24px). 
+ÔÇó    Dentro de sec├º├úo, entre H e par├ígrafo: mb-8 md:mb-10 (32/40px). 
+ÔÇó    Sec├º├Áes entre si: py-20 md:py-24 (80/96px). 
+Ritmo vertical 
+ÔÇó    Padding horizontal responsivo: px-6 md:px-8 sempre. 
+ÔÇó    max-w-2xl (672px) para forms e CTAs centrados. 
+ÔÇó    max-w-3xl (768px) para sec├º├Áes de texto denso (manifesto, problema).  
+ÔÇó    max-w-5xl (1024px) para sec├º├Áes normais. 
+Container central 
+xl:                                          ÔëÑ 1280px                   Desktop largo. Apenas ajustes finos. 
+lg:                                          ÔëÑ 1024px                   Desktop. Layout completo. 
+md:                                       ÔëÑ 768px                     Tablet horizontal. Transi├º├úo para 2 colunas. 
+sm:                                        ÔëÑ 640px                     Tablet vertical. 
+Mobile (default)                  < 640px                     Design base. Single column. 
+Breakpoint                          Width m├¡nima         Uso 
+Breakpoints (Tailwind defaults mantidos) 
+ 
+10. Grid, espa├ºamento e breakpoints
+ÔÇó    Body m├íximo 72 caracteres de linha (max-w-2xl em Tailwind). 
+ÔÇó    Italic s├│ para ├¬nfase sem├óntica real, nunca decorativa. 
+ÔÇó    Display (Crimson Text) em H1 hero e cita├º├Áes longas. Corpo sempre Inter.  
+ÔÇó    H1 ├║nico por p├ígina (SEO + acessibilidade). 
+Regras 
+text-6xl                           60px / 3.75rem               1.05                     Hero principal (desktop) 
+text-5xl                           48px / 3rem                    1.1                       Hero secund├írio 
+text-4xl                           36px / 2.25rem               1.2                       H1 pequeno 
+text-3xl                           30px / 1.875rem             1.3                       H2 
+text-2xl                           24px / 1.5rem                 1.4                       H3, sec├º├Áes 
+text-xl                             20px / 1.25rem               1.5                       Sub-t├¡tulos pequenos 
+text-lg                             18px / 1.125rem             1.6                       Corpo de destaque 
+----------------Page (10) Break----------------
+                                                           
+Button.displayName = 'Button';
+ 
+);
+ 
+  )
+ 
+{...props} />
+ 
+    <button ref={ref} className={cn(buttonVariants({ variant, size }), className)} 
+  ({ className, variant, size, ...props }, ref) => (
+ 
+export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
+ 
+ 
+  VariantProps<typeof buttonVariants> {}
+ 
+export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement>,
+ 
+ 
+);
+ 
+  }
+ 
+    defaultVariants: { variant: 'primary', size: 'md' },
+ 
+    },
+ 
+      },
+ 
+        lg: 'h-14 px-8 text-base',
+ 
+        md: 'h-11 px-6 text-[15px]',
+ 
+        sm: 'h-9 px-4 text-sm',
+ 
+      size: {
+ 
+      },
+ 
+        link: 'text-navy underline-offset-4 hover:underline',
+ 
+        ghost: 'text-navy hover:bg-accent',
+ 
+        secondary: 'border border-navy text-navy hover:bg-navy hover:text-white',
+ 
+        primary: 'bg-navy text-white hover:bg-teal hover:-translate-y-px',
+ 
+      variant: {
+ 
+    variants: {
+ 
+  {
+ 
+  'disabled:opacity-50 disabled:pointer-events-none rounded-md',
+ 
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal ' +
+ 
+  'inline-flex items-center justify-center font-semibold transition-all ' +
+ 
+const buttonVariants = cva(
+ 
+ 
+import { ButtonHTMLAttributes, forwardRef } from 'react';
+ 
+import { cn } from '@/lib/utils';
+ 
+import { cva, type VariantProps } from 'class-variance-authority';
+ 
+// src/components/ui/button.tsx
+ 
+Button ÔÇö   especifica├º├úo 
+wobble 
+Link                                                                               Links inline com underline animado 
+internal, external, 
+StatusItem                      done, doing, planned           Itens de ÔÇÿestado da constru├º├úoÔÇÖ 
+Quote                             ÔÇö                                           Cita├º├Áes com quote mark decorativo 
+Container                        sm, md, lg                             Wrapper de largura m├íxima 
+Section                            cream, white, navy               Wrapper sem├óntico com padding consistente 
+Card                                default, bordered                 Listas de features, estado da constru├º├úo 
+Pill / Badge                     default, accent, dark            Pre-header de sec├º├Áes 
+FormField                       ÔÇö                                           Wrapper com label + input + error 
+----------------Page (11) Break----------------
+Excel. 
+Quote: 
+H├í 40 anos os hospitais informatizaram-se. Os consult├│rios de psic├│logos correm ainda em caderno e 
+continua em papel e mem├│ria. 
+psic├│logos ÔÇö  apps que substituem terapia, chatbots que d├úo conselhos, trackers gen├®ricos. O consult├│rio 
+P2: 
+O problema n├úo ├® falta de tecnologia. ├ë que toda a tecnologia para sa├║de mental foi constru├¡da sem 
+n├úo se lembra de metade, distorce a outra metade, e o psic├│logo come├ºa cada sess├úo ├ás cegas. 
+not├¡cia, uma crise ├ás 3 da manh├ú. Nenhuma dessas coisas entra com ele na pr├│xima consulta ÔÇö  porque ele j├í 
+P1: 
+Entre sess├Áes passam 7 ou 14 dias. O paciente vive. Chora, dorme mal, tem uma discuss├úo, uma boa 
+H2: 
+Existe um buraco entre consultas. Quem paga o buraco ├® o paciente. 
+Pill: 
+O problema 
+Copy final ÔÇö  Section 2 (Problema) 
+Nota: 
+Estou a falar com psic├│logos antes de escrever uma linha de c├│digo que n├úo sirva para nada. 
+CTA 2: 
+Acompanhar a constru├º├úo 
+CTA 1: 
+Sou psic├│logo/a ┬À quero conversar 
+ao consult├│rio o que o caderno perde ÔÇö  sem substituir uma v├¡rgula do trabalho cl├¡nico. 
+Sub: 
+Mensana ├® um espa├ºo digital entre sess├Áes, constru├¡do com psic├│logos licenciados em Portugal. Devolve 
+ 
+fechar.
+H1: 
+A cada sess├úo, dez minutos perdidos a recuperar contexto. E o caderno continua a 
+Badge: 
+A construir, em p├║blico, desde Abril 2026 
+Copy final ÔÇö  Section 1 (Hero) 
+ÔÇó    Section 9 ÔÇö  Footer 
+ÔÇó    Section 8 ÔÇö  Assinatura pessoal (quote do fundador) 
+ÔÇó    Section 7 ÔÇö  CTA Newsletter (form curto) 
+ÔÇó    Section 6 ÔÇö  CTA Psic├│logo (form) 
+ÔÇó    Section 5 ÔÇö  Estado da constru├º├úo (transpar├¬ncia radical) 
+ÔÇó    Section 4 ÔÇö  Linhas vermelhas (fundo navy, alto contraste) 
+ÔÇó    Section 3 ÔÇö  Como funciona (3 pe├ºas) 
+ÔÇó    Section 2 ÔÇö  Problema (fundo branco) 
+ÔÇó    Section 1 ÔÇö  Hero 
+Sec├º├Áes ordenadas 
+newsletter. Secundariamente, credibilidade. 
+Convers├úo de tr├ífego cold (LinkedIn DM, email) em (a) aplica├º├úo para conversa de 30 min ou (b) inscri├º├úo na 
+Prop├│sito 
+ 
+12. Homepage (/)
+ÔÇö  altera├º├Áes s├│ via atualiza├º├úo deste documento. 
+Para cada p├ígina: prop├│sito, sec├º├Áes, copy final em portugu├¬s, estados, intera├º├Áes, erros. O copy ├® definitivo 
+ 
+Parte IV ÔÇö  P├íginas (copy final + especifica├º├úo)
+----------------Page (12) Break----------------
+CTA: 
+Quero uma conversa de 30 min 
+Form: 
+[Form ┬À ver Sec├º├úo 18] 
+conversa de 30 minutos. Sem pitch. Sem compromisso. Trago as perguntas; tu trazes a realidade. 
+P: 
+Preciso muito mais do teu ceticismo do que do teu entusiasmo. Se praticas em Portugal, aceita uma 
+H2: 
+Estou a construir com psic├│logos, n├úo para psic├│logos. 
+Pill: 
+Para psic├│logos em Portugal 
+Copy final ÔÇö  Section 6 (CTA Psic├│logo) 
+Planned: 
+Ôùï Piloto cl├¡nico com 20 pacientes ÔÇö  Janeiro 2027 
+Planned: 
+Ôùï Prot├│tipo funcional ÔÇö  Setembro 2026 
+Doing: 
+Ôå╗ Design partners (10 slots) ÔÇö  aberto 
+Doing: 
+Ôå╗ Entrevistas com psic├│logos em PT ÔÇö  objetivo 30 entrevistas at├® fim do trimestre 
+Doing: 
+Ôå╗ Wireframes dos fluxos paciente e terapeuta ÔÇö  naveg├ível at├® fim de Maio 
+Done: 
+Ô£ô Estudo de mercado e tese validados ÔÇö  Abril 2026 
+H2: 
+Transpar├¬ncia radical sobre o estado da constru├º├úo. 
+Pill: 
+Onde estamos hoje 
+Copy final ÔÇö  Section 5 (Estado da constru├º├úo) 
+de produ├º├úo. 
+LV5: 
+N├úo vai lan├ºar sem valida├º├úo cl├¡nica. Co-constru├º├úo com psic├│logos licenciados antes de qualquer linha 
+LV4: 
+N├úo vai interpretar clinicamente por ti. Sumariza, sinaliza, organiza ÔÇö  nunca conclui. 
+LV3: 
+N├úo vai mostrar publicidade. Nenhuma. Os teus pacientes n├úo s├úo produto. 
+para dados sens├¡veis. 
+LV2: 
+N├úo vai guardar dados fora da Europa. Hosting 100% EU, GDPR Art. 9 levado a s├®rio, self-hosting de LLMs 
+LV1: 
+N├úo vai substituir o psic├│logo. Nunca. N├úo h├í ÔÇÿterapia com IAÔÇÖ nem ÔÇÿdiagn├│stico autom├íticoÔÇÖ. 
+H2: 
+Cinco coisas que o Mensana nunca vai fazer. 
+Pill: 
+Linhas vermelhas 
+Copy final ÔÇö  Section 4 (Linhas vermelhas, fundo navy) 
+consentimento. A alian├ºa terap├¬utica ├® a feature principal, n├úo uma consequ├¬ncia acidental. 
+Pe├ºa 3 P: 
+O paciente v├¬ exatamente o mesmo que o psic├│logo. Nada ├® opaco, nada ├® interpretado sem 
+Pe├ºa 3 H: 
+Transpar├¬ncia total 
+manteve, sinais de alerta. Em 90 segundos de leitura, n├úo em 10 minutos de recapitula├º├úo. 
+Pe├ºa 2 P: 
+Uma hora antes da sess├úo, o psic├│logo recebe um resumo estruturado: o que mudou, o que se 
+Pe├ºa 2 H: 
+S├¡ntese clinicamente ├║til 
+friccionante num dia. Nada a mais, nada a menos. 
+Pe├ºa 1 P: 
+O paciente regista em voz (30s), texto livre ou tr├¬s prompts din├ómicos ÔÇö  escolhe o que for menos 
+Pe├ºa 1 H: 
+Registo entre sess├Áes 
+H2: 
+Tr├¬s pe├ºas. Nenhuma substitui o psic├│logo. Todas devolvem tempo cl├¡nico. 
+Pill: 
+O que estamos a construir 
+Copy final ÔÇö  Section 3 (Como funciona) 
+----------------Page (13) Break----------------
+A/D 1 Antes: 
+Segunda 09h00. Primeira sess├úo. Abres o caderno, rel├¬s as notas da semana passada em diagonal, 
+H2: 
+Tr├¬s momentos do teu dia que mudam. 
+Copy ÔÇö  S3 (Antes / Depois) 
+que N├âO faz, e onde preciso da tua discord├óncia. 
+Sub: 
+Esta p├ígina n├úo ├® uma lista de features. ├ë uma proposta de di├ílogo. Vou expor o que o Mensana faz, o 
+H1: 
+ 
+Se praticas terapia em Portugal, ├® para ti que estou a construir.
+Copy ÔÇö  Hero 
+ÔÇó    S8 ÔÇö  CTA duplo: conversar ou aplicar para DP 
+ÔÇó    S7 ÔÇö  FAQ cl├¡nica (8-10 perguntas) 
+ÔÇó    S6 ÔÇö  Integra├º├úo com a tua pr├ítica (como entra) 
+ÔÇó    S5 ÔÇö  Modelo de neg├│cio (transpar├¬ncia de pre├ºos futuros) 
+ÔÇó    S4 ÔÇö  O que N├âO muda (prote├º├úo do trabalho cl├¡nico) 
+ÔÇó    S3 ÔÇö  O que muda com o Mensana (3 cen├írios antes/depois) 
+ÔÇó    S2 ÔÇö  O teu dia t├¡pico (empathy section, espelho) 
+ÔÇó    S1 ÔÇö  Hero espec├¡fico para psic├│logos (copy diferente da homepage) 
+Sec├º├Áes ordenadas 
+homepage, mais cl├¡nico. Alvo: convers├úo para form de contacto ou para design partner. 
+P├ígina de mid-funnel para psic├│logos que querem mais detalhe antes de aplicar. Mais denso que a 
+Prop├│sito 
+ 
+13. Para psic├│logos (/para-psicologos)
+};
+ 
+  twitter: { card: 'summary_large_image' },
+ 
+  },
+ 
+    images: [{ url: '/og-default.png', width: 1200, height: 630 }],
+ 
+    description: '...',
+ 
+    title: 'Mensana ┬À A cada sess├úo, dez minutos perdidos a recuperar contexto.',
+ 
+    siteName: 'Mensana',
+ 
+    url: 'https://mensana.pt',
+ 
+    locale: 'pt_PT',
+ 
+    type: 'website',
+ 
+  openGraph: {
+ 
+               + 'Devolve ao consult├│rio o que o caderno perde.',
+ 
+  description: 'Um espa├ºo digital entre sess├Áes, constru├¡do com psic├│logos licenciados. '
+ 
+  title: 'Mensana ┬À Infraestrutura digital para psic├│logos em Portugal',
+ 
+export const metadata: Metadata = {
+ 
+Meta e OG 
+pr├│ximas 48hÔÇÖ e limpa campos. 
+ÔÇó    Submit do form: disabled state com spinner, ap├│s sucesso mostra mensagem ÔÇÿVou escrever-te nas 
+ÔÇó    Form: valida├º├úo inline (onBlur), erros em vermelho (--danger) com ├¡cone, sucesso com toast. 
+ÔÇó    Hero CTA primary: hover ÔåÆ bg muda navyÔåÆteal + translate -1px. 
+ÔÇó    Scroll-reveal suave nas sec├º├Áes (fade in + translate y 20px ÔåÆ 0), threshold 0.2, duration 600ms. 
+Intera├º├Áes e estados 
+----------------Page (14) Break----------------
+Ofere├ºo 1: 
+Nove meses de acesso gratuito, do prot├│tipo ao lan├ºamento p├║blico. 
+H2: 
+Simetria: o que ofere├ºo, o que pe├ºo. 
+Copy ÔÇö  O que ofere├ºo / O que pe├ºo (duas colunas) 
+custo. Com direito a influenciar funcionalidades, conhecer o c├│digo e partir o barco se n├úo fizer sentido. 
+Sub: 
+Procuro 10 psic├│logos cl├¡nicos em Portugal para co-conceber o produto desde o primeiro wireframe. Sem 
+H1: 
+ 
+Co-construir o Mensana desde antes de existir.
+Badge: 
+10 slots ┬À Aberto at├® 30 Junho 2026 
+Copy ÔÇö  Hero 
+quem n├úo se identifica) e motivar quem se identifica. 
+Recolher aplica├º├Áes qualificadas para os 10 slots de design partner. P├ígina deve seleccionar por si (filtrar 
+Prop├│sito 
+ 
+14. Design Partners (/design-partners)
+49Ôé¼), pacientes usam gratuitamente via ti. 
+ÔÇó    Q: Quanto vai custar? R: Modelo B2B2C: tu pagas subscri├º├úo mensal (ainda  a definir, provavelmente 29-
+plataformas de teleconsulta no M├¬s 6.  
+ÔÇó    Q: Integra com o software que j├í uso? R: Exporta├º├úo para CSV/PDF desde o dia 1. Integra├º├Áes com 
+modo ÔÇÿinvestiga├º├úo colaborativaÔÇÖ com consentimento expl├¡cito. 
+ÔÇó    Q: Vai ser certificado como dispositivo m├®dico? R: Sim, classe IIa pelo MDR at├® ao M├¬s 18. At├® l├í, uso em 
+ÔÇó    Q: E a responsabilidade cl├¡nica? R: Continua toda tua. Mensana ├® ferramenta, n├úo co -respons├ível. 
+com encripta├º├úo end-to-end ao n├¡vel do paciente).  
+ÔÇó    Q: Quem tem acesso aos dados? R: S├│ tu e o paciente. Nem a equipa Mensana v├¬ dados cl├¡nicos (hosting 
+os 10min para o que importa. 
+ÔÇó    Q: Isto n├úo corta a intimidade da sess├úo? R: Pelo contr├írio. Chegas ├á sess├úo com o contexto e podes usar 
+Verificas em 3 cliques. 
+ÔÇó    Q: E se a IA alucinar no resumo? R: O resumo mostra sempre a fonte original (texto/voz do paciente). 
+obriga ningu├®m. 
+ÔÇó    Q: E se o paciente n├úo quiser registar entre sess├Áes? R: Fica exatamente como est├í hoje. Mensana n├úo 
+Copy ÔÇö  S7 (FAQ) 
+mostra tend├¬ncia. Sem fric├º├úo, sem tempo extra teu. 
+A/D 3 Depois: 
+Sexta 20h00. Os 4 pacientes preencheram o PHQ-9 automaticamente entre sess├Áes. Dashboard 
+N├úo vais. Volta-se no m├¬s seguinte. 
+A/D 3 Antes: 
+Sexta 20h00. Acabas a semana. Tens de aplicar PHQ-9 em 4 pacientes este m├¬s. Sabes que devias. 
+queda moderada, nenhum sinal de crise. Liga-lhe tu amanh├ú, com dados. 
+A/D 2 Depois: 
+Quinta 18h45. Paciente falta. Abres o Mensana: registou tr├¬s vezes esta semana, humor em 
+at├® ├á pr├│xima. Quinze dias no escuro. 
+A/D 2 Antes: 
+Quinta 18h45. Paciente falta. N├úo sabes se piorou, se esqueceu, se ├® resist├¬ncia. N├úo vais saber 
+dormiu 4h duas noites. Vais para a sess├úo com contexto, n├úo com suposi├º├Áes. 
+A/D 1 Depois: 
+Segunda 08h30. Abres o Mensana. Resumo de 90s: humor est├ível, conflito com m├úe domingo, 
+tentas lembrar-te se ela falou do namorado ou do pai. Acertas 60%. 
+----------------Page (15) Break----------------
+ÔÇó    O que me assusta (vulnerabilidade calibrada ÔÇö  2-3 medos reais). 
+ÔÇó    A tese do Mensana em 3 frases. 
+ÔÇó    Porque ├® que as solu├º├Áes atuais n├úo servem (sem nomear concorrentes ÔÇö  nomear o padr├úo). 
+ÔÇó    Observa├º├úo do problema como aparece na realidade (n├úo em slides). 
+ÔÇó    Par├ígrafo de abertura: a vinheta pessoal (primo/amigo/hist├│ria concreta que disparou a ideia). 
+Conte├║do sugerido (a personalizar) 
+ÔÇó    Imagens: nenhuma. S├│ texto e respiro tipogr├ífico. 
+ÔÇó    M├íximo 1200 palavras 
+ÔÇó    Sem CTAs no corpo ÔÇö  apenas no final 
+ÔÇó    6-8 sec├º├Áes narrativas, sem subheadings formais 
+ÔÇó    H1 grande, em Crimson Text, display 
+Estrutura 
+comprometer. ├ë a p├ígina com mais alma. Escrita em MDX para facilitar edi├º├úo. 
+P├ígina longa, liter├íria, lida por quem j├í est├í interessado e quer entender o ÔÇÿporqu├¬ÔÇÖ antes de se 
+Prop├│sito 
+ 
+15. Manifesto (/manifesto)
+ÔÇö  e prometo explicar porqu├¬ num email personalizado.ÔÇÖ 
+min com quem selecionar. Sele├º├úo final at├® 30 Junho. Se n├úo ouvires de mim em 14 dias, foste preterido/a 
+Mensagem de confirma├º├úo com expectativa clara: ÔÇÿRecebi. Vou rever nos pr├│ximos 7 dias e marcar call de 30 
+P├│s-submiss├úo 
+ÔÇó    Disponibilidade para come├ºar (radio: imediata / 1 m├¬s / 3 meses) 
+ÔÇó    Dealbreaker (textarea, 200-500 caracteres ÔÇö  ÔÇÿo que te faria sair do programaÔÇÖ) 
+ÔÇó    Motiva├º├úo (textarea, 500-1500 caracteres obrigat├│rio) 
+ÔÇó    Cidade / distrito 
+ÔÇó    Pacientes ativos aproximados (number) 
+ÔÇó    Anos de pr├ítica (number, 0-50) 
+ÔÇó    C├®dula profissional OPP (valida├º├úo formato + verifica├º├úo futura contra API OPP) 
+Form ÔÇö  campos espec├¡ficos 
+Pe├ºo 5: 
+Assinatura de NDA m├║tuo e acordo de design partner (1 p├ígina, redigido em humano). 
+Pe├ºo 4: 
+Compromisso de sair se deixar de fazer sentido ÔÇö  sem drama, com clareza. 
+Pe├ºo 3: 
+Opini├úo forte. Especialmente se n├úo gostas de apps. 
+Pe├ºo 2: 
+Disponibilidade para 1h/m├¬s de feedback estruturado (+ ~1h informal). 
+Pe├ºo 1: 
+Que tenhas pr├ítica cl├¡nica ativa e licen├ºa OPP v├ílida. 
+Ofere├ºo 5: 
+Transpar├¬ncia total sobre estado do neg├│cio, finan├ºas, decis├Áes. 
+Ofere├ºo 4: 
+Co-cr├®dito na primeira comunica├º├úo p├║blica do Mensana (com permiss├úo). 
+Ofere├ºo 3: 
+Direito de veto sobre funcionalidades que consideres clinicamente inaceit├íveis. 
+Ofere├ºo 2: 
+Uma hora/m├¬s de feedback estruturado comigo ÔÇö  paga em caf├®s virtuais. 
+----------------Page (16) Break----------------
+aos termos 
+Termos e condi├º├Áes             de responsabilidade (importante healthtech) ┬À Jurisdi├º├úo aplic├ível ┬À Altera├º├Áes 
+Objeto ┬À Condi├º├Áes de acesso ┬À Uso aceit├ível ┬À Propriedade intelectual ┬À Limita├º├úo 
+Data ├║ltima atualiza├º├úo 
+Pol├¡tica de privacidade        com terceiros ┬À Per├¡odo reten├º├úo ┬À Direitos do titular ┬À DPO ┬À Reclama├º├úo CNPD ┬À 
+Respons├ível tratamento ┬À Dados recolhidos ┬À Finalidades ┬À Bases legais ┬À Partilha 
+P├ígina                                  Sec├º├Áes obrigat├│rias 
+Pol├¡ticas ÔÇö  conte├║do obrigat├│rio por p├ígina 
+ÔÇó    Contacto para d├║vidas em cada p├ígina 
+ÔÇó    Sec├º├Áes numeradas 
+ÔÇó    Table of contents com links ├óncora 
+ÔÇó    Data da ├║ltima atualiza├º├úo 
+ÔÇó    H1 claro 
+Estrutura standard (igual para as tr├¬s) 
+ 
+17. P├íginas legais
+ÔÇó    Certifica├º├úo CE MDR Classe IIa ÔÇö  iniciada no M├¬s 15, conclu├¡da M├¬s 24 
+ÔÇó    Certifica├º├úo ISO 27001 ÔÇö  iniciada no M├¬s 12 
+ÔÇó    Primeira auditoria de seguran├ºa externa ÔÇö  Novembro 2026 
+ÔÇó    Nomea├º├úo de DPO fracionado ÔÇö  Julho 2026 
+ÔÇó    DPIA (Data Protection Impact Assessment) completa ÔÇö  Junho 2026 
+Compromissos expl├¡citos (todos com data) 
+ÔÇó    S9 ÔÇö  DPO e contacto (DPO fracionado nomeado a partir do M├¬s 3) 
+ÔÇó    S8 ÔÇö  Auditoria externa (planos para penetration testing anual, SOC 2 no M├¬s 18) 
+ÔÇó    S7 ÔÇö  Incidentes (como comunicamos se algo correr mal ÔÇö  compromisso de 72h) 
+ÔÇó    S6 ÔÇö  GDPR e Artigo 9 (bases legais, consentimentos, direitos dos titulares) 
+ÔÇó    S5 ÔÇö  IA e LLMs (self-hosting para dados sens├¡veis, nunca OpenAI/Google para texto cl├¡nico) 
+ÔÇó    S4 ÔÇö  Quem tem acesso (staff nunca, sistema sim, paciente e psic├│logo primeiros) 
+ÔÇó    S3 ÔÇö  Como protegemos os dados (encripta├º├úo em tr├ónsito e em repouso, gest├úo de chaves) 
+ÔÇó    S2 ÔÇö  Onde vivem os dados (infraestrutura EU, servidores, jurisdi├º├Áes) 
+ÔÇó    S1 ÔÇö  Resumo em 60 segundos (para quem n├úo ├® t├®cnico) 
+Sec├º├Áes 
+brinquedo. T├®cnica e factual. 
+P├ígina que psic├│logos e potenciais parceiros institucionais v├úo procurar. ├ë o que separa healthtech s├®rio de 
+Prop├│sito 
+ 
+16. Seguran├ºa e privacidade (/seguranca)
+ÔÇó    Assinatura final com convite suave a conversar. 
+ÔÇó    A quem me dirijo (psic├│logos, co-fundador, design partners, ningu├®m mais). 
+ÔÇó    O que me d├í esperan├ºa (evid├¬ncia cient├¡fica, primeiras entrevistas, aliados). 
+----------------Page (17) Break----------------
+                                                           
+exig├¬ncia regulat├│ria para healthtech em PT. 
+crise, contacte SNS 24 (808 24 24 24) ou linha SOS Voz Amiga (213 544 545).ÔÇÖ Isto n├úo ├® s├│ boa pr├ítica ÔÇö  ├® 
+Na T&C, incluir sec├º├úo expl├¡cita ÔÇÿEste servi├ºo n├úo substitui acompanhamento cl├¡nico profissional. Em caso de 
+Nota cr├¡tica sobre sa├║de mental 
+consentimento ┬À Como revogar ┬À Cookies de terceiros (se houver) 
+Pol├¡tica de cookies 
+Tipos de cookies usados ┬À Lista nominal ┬À Finalidade ┬À Dura├º├úo ┬À Como gerir 
+----------------Page (18) Break----------------
+    // Insert em Supabase
+ 
+ 
+    const data = contactSchema.parse(body);
+ 
+    const body = await req.json();
+ 
+  try {
+ 
+export async function POST(req: NextRequest) {
+ 
+ 
+import { resend } from '@/lib/resend';
+ 
+import { supabase } from '@/lib/supabase/server';
+ 
+import { contactSchema } from '@/lib/schemas';
+ 
+import { NextRequest, NextResponse } from 'next/server';
+ 
+API Route (src/app/api/contacto/route.ts) 
+export type DesignPartnerApplication = z.infer<typeof designPartnerSchema>;
+ 
+export type ContactFormData = z.infer<typeof contactSchema>;
+ 
+ 
+});
+ 
+  consentimentoDados: z.literal(true),
+ 
+  consentimentoContacto: z.literal(true),
+ 
+  disponibilidade: z.enum(['imediata', '1-mes', '3-meses']),
+ 
+  dealbreaker: z.string().min(200).max(500),
+ 
+  motivacao: z.string().min(500).max(1500),
+ 
+  cidade: z.string().min(2).max(80),
+ 
+  contexto: z.enum([...]),  // mesmo enum
+ 
+  pacientesAtivos: z.number().int().min(0).max(500),
+ 
+  anosPratica: z.number().int().min(0).max(50),
+ 
+  cedulaOPP: z.string().regex(/^\d{4,6}$/, 'Formato c├®dula OPP inv├ílido'),
+ 
+  telefone: z.string().regex(/^[+0-9\s-]{9,20}$/).optional(),
+ 
+  email: z.string().email(),
+ 
+  nome: z.string().min(2).max(120),
+ 
+export const designPartnerSchema = z.object({
+ 
+ 
+});
+ 
+  consentimentoNewsletter: z.boolean().optional(),
+ 
+  }),
+ 
+    errorMap: () => ({ message: 'Consentimento obrigat├│rio para contacto' })
+ 
+  consentimentoContacto: z.literal(true, {
+ 
+  mensagem: z.string().max(2000).optional(),
+ 
+  ]),
+ 
+    'design-partner', 'co-fundador', 'investigacao', 'outro'
+ 
+    'curiosidade', 'cetico', 'interessado-usar',
+ 
+  razao: z.enum([
+ 
+  ]),
+ 
+    'academico', 'comunitario', 'outro'
+ 
+    'clinico-privado', 'clinico-institucional', 'organizacional',
+ 
+  contexto: z.enum([
+ 
+  email: z.string().email('Email inv├ílido'),
+ 
+  nome: z.string().min(2, 'M├¡nimo 2 caracteres').max(120),
+ 
+export const contactSchema = z.object({
+ 
+ 
+import { z } from 'zod';
+ 
+Schema Zod (src/lib/schemas.ts) 
+ 
+18. Forms, valida├º├úo e submiss├úo
+ 
+Parte V ÔÇö  Backend e opera├º├Áes
+----------------Page (19) Break----------------
+);
+ 
+  notas_internas text
+ 
+  estado text not null default 'novo',  -- novo | contactado | agendado | descartado
+ 
+  origem text not null default 'homepage',
+ 
+  consentimento_newsletter boolean default false not null,
+ 
+  mensagem text,
+ 
+  razao text not null,
+ 
+  contexto text not null,
+ 
+  email text not null,
+ 
+  nome text not null,
+ 
+  created_at timestamptz default now() not null,
+ 
+  id uuid primary key default gen_random_uuid(),
+ 
+create table public.contactos (
+ 
+-- contactos: submiss├Áes do form homepage
+ 
+Tabelas 
+ 
+19. Supabase schema
+ÔÇó    Honeypot field (input hidden ÔÇÿwebsiteÔÇÖ) ÔÇö  se preenchido, silent reject. 
+ÔÇó    Em caso de rate limit excedido, retornar 429 com mensagem amig├ível. 
+ÔÇó    Usar @upstash/ratelimit (free tier). Limite: 3 submissions por IP por hora. 
+Rate limiting (obrigat├│rio) 
+}
+ 
+  }
+ 
+    return NextResponse.json({ ok: false, error: String(err) }, { status: 400 });
+ 
+  } catch (err) {
+ 
+    return NextResponse.json({ ok: true });
+ 
+ 
+    });
+ 
+nome]',
+ 
+      text: 'Ol├í ' + data.nome + ',\n\nRecebi. Vou escrever-te nas pr├│ximas 48h.\n\nÔÇö [teu 
+      subject: 'Recebi o teu contacto ÔÇö Mensana',
+ 
+      to: data.email,
+ 
+      from: 'Mensana <hello@mensana.pt>',
+ 
+    await resend.emails.send({
+ 
+    // Email de confirma├º├úo ao psic├│logo
+ 
+ 
+    });
+ 
+      text: JSON.stringify(data, null, 2),
+ 
+      subject: `Novo contacto: ${data.nome} (${data.razao})`,
+ 
+      to: 'oneca1468@gmail.com',
+ 
+      from: 'Mensana <hello@mensana.pt>',
+ 
+    await resend.emails.send({
+ 
+    // Email para ti
+ 
+ 
+    if (error) throw error;
+ 
+    });
+ 
+      origem: 'homepage',
+ 
+      consentimento_newsletter: data.consentimentoNewsletter ?? false,
+ 
+      mensagem: data.mensagem,
+ 
+      razao: data.razao,
+ 
+      contexto: data.contexto,
+ 
+      email: data.email,
+ 
+      nome: data.nome,
+ 
+    const { error } = await supabase.from('contactos').insert({
+ 
+----------------Page (20) Break----------------
+ÔÇó    Integra├º├úo via webhook: quando algu├®m se inscreve via site, API Mensana ÔåÆ Mailerlite. 
+para conversa. 
+ÔÇó    Automation: email de boas-vindas 30 min ap├│s confirma├º├úo, com manifesto resumido e convite suave 
+ÔÇó    Custom fields: origem (homepage, manifesto, outro), data subscri├º├úo, idioma (PT / futuro EN). 
+ÔÇó    Lista ├║nica: ÔÇÿMensana MensalÔÇÖ. Double opt-in ON. 
+Mailerlite (newsletter) 
+(double opt-in). 
+ÔÇó    Tipos de email transacional: confirma├º├úo contacto, confirma├º├úo DP application, confirma├º├úo newsletter 
+ÔÇó    Templates: React Email (componentes React para emails, preview local). 
+ÔÇó    Sender: hello@mensana.pt. Reply-to: o teu email pessoal nos primeiros 3 meses. 
+ÔÇó    Domain verification: adicionar SPF, DKIM, DMARC ao DNS do mensana.pt. 
+Resend (transacional) 
+ 
+20. Email transacional e newsletter
+-- Nenhuma policy p├║blica. S├│ server-side com service_role key.
+ 
+alter table public.newsletter_subscriptions enable row level security;
+ 
+alter table public.design_partner_applications enable row level security;
+ 
+alter table public.contactos enable row level security;
+ 
+-- RLS: tudo fechado, s├│ service_role escreve/l├¬
+ 
+ 
+);
+ 
+  token_confirmacao uuid default gen_random_uuid() not null
+ 
+  confirmado boolean default false not null,
+ 
+  origem text not null,
+ 
+  created_at timestamptz default now() not null,
+ 
+  email text unique not null,
+ 
+  id uuid primary key default gen_random_uuid(),
+ 
+create table public.newsletter_subscriptions (
+ 
+-- newsletter_subscriptions (usar s├│ se n├úo usar Mailerlite)
+ 
+ 
+);
+ 
+  notas_internas text
+ 
+  score int,
+ 
+  estado text not null default 'novo',
+ 
+  disponibilidade text not null,
+ 
+  dealbreaker text not null,
+ 
+  motivacao text not null,
+ 
+  cidade text not null,
+ 
+  contexto text not null,
+ 
+  pacientes_ativos int not null,
+ 
+  anos_pratica int not null,
+ 
+  cedula_opp text not null,
+ 
+  telefone text,
+ 
+  email text not null,
+ 
+  nome text not null,
+ 
+  created_at timestamptz default now() not null,
+ 
+  id uuid primary key default gen_random_uuid(),
+ 
+create table public.design_partner_applications (
+ 
+-- design_partner_applications
+ 
+ 
+create index contactos_estado_idx on public.contactos(estado);
+ 
+create index contactos_created_idx on public.contactos(created_at desc);
+ 
+----------------Page (21) Break----------------
+                                                           
+----------------Page (22) Break----------------
+ÔÇó    cta_click: hero_primary, hero_secondary, section_cta  
+ÔÇó    form_submit: contact, design_partner, newsletter (diferenciar) 
+ÔÇó    pageview (autom├ítico) 
+Events a trackear 
+ÔÇó    Sem cookies ÔåÆ sem banner cookie obrigat├│rio para analytics (s├│ para cookies n├úo-essenciais). 
+ÔÇó    Script via next/script no RootLayout, com data-domain=ÔÇÿmensana.ptÔÇÖ. 
+ÔÇó    Conta Plausible EU Cloud (plausible.io/eu) ÔÇö  Ôé¼9/m├¬s, dados em Frankfurt. 
+Setup 
+ 
+22. Analytics com Plausible
+ÔÇó    Submeter sitemap ao Google Search Console e Bing Webmaster no launch. 
+ÔÇó    robots.ts especifica: allow all, sitemap URL. 
+ÔÇó    sitemap.ts em app/ gera sitemap.xml automaticamente com todas as rotas. 
+Sitemap e robots 
+/>
+ 
+  }) }}
+ 
+    addressCountry: 'PT',
+ 
+    foundingDate: '2026-04',
+ 
+    description: 'Infraestrutura digital para psic├│logos em Portugal',
+ 
+    logo: 'https://mensana.pt/logo.png',
+ 
+    url: 'https://mensana.pt',
+ 
+    name: 'Mensana',
+ 
+    '@type': 'Organization',
+ 
+    '@context': 'https://schema.org',
+ 
+  dangerouslySetInnerHTML={{ __html: JSON.stringify({
+ 
+  type="application/ld+json"
+ 
+<script
+ 
+// Em layout.tsx, adicionar JSON-LD
+ 
+Structured data (schema.org) 
+ÔÇó    twitter:card = summary_large_image. 
+ÔÇó    og:image ÔÇö  criar 1 imagem default 1200x630 navy + logo + frase. 
+ÔÇó    og:type, og:url, og:site_name, og:title, og:description, og:locale=pt_PT. 
+Open Graph 
+ÔÇó    robots: index, follow (uma vez que o site esteja pronto). 
+ÔÇó    lang=ÔÇÿpt-PTÔÇÖ no html tag. 
+ÔÇó    canonical URL em todas as p├íginas. 
+ÔÇó    description: 150-160 caracteres, primeira frase captura o click. 
+ÔÇó    title: m├íximo 60 caracteres, inclui ÔÇÿMensanaÔÇÖ e palavra-chave. 
+Meta tags obrigat├│rias (via Next.js metadata API) 
+ 
+21. SEO, meta tags e Open Graph
+ 
+Parte VI ÔÇö  Launch e p├│s-launch
+----------------Page (23) Break----------------
+ÔÇó    Supabase client s├│ carregado em p├íginas que precisam (client-side). 
+ÔÇó    Framer Motion: tree-shake via LazyMotion para reduzir bundle. 
+ÔÇó    Zero JavaScript de terceiros al├®m do Plausible snippet (~1kb). 
+ÔÇó    Fonts self-hosted via next/font (Inter + Crimson Text). Display swap. 
+ÔÇó    Zero imagens raster na homepage (todas SVG ou next/image com priority). 
+Regras de performance 
+INP (Interaction to Next Paint)                  < 200ms                                < 200ms 
+CLS (Cumulative Layout Shift)                   < 0.05                                    < 0.05 
+LCP (Largest Contentful Paint)                   < 2.5s                                    < 1.5s 
+SEO                                                              100                                        100 
+Best Practices                                             ÔëÑ 95                                       ÔëÑ 95 
+Accessibility                                                100                                        100 
+Performance                                               ÔëÑ 90                                       ÔëÑ 95 
+M├®trica                                                       Alvo mobile                         Alvo desktop 
+Metas (Lighthouse) 
+ 
+24. Performance budget
+ÔÇó    Log de exerc├¡cio de direitos (tabela auditoria). 
+ÔÇó    Mecanismo autom├ítico: email para contact@ ÔåÆ ticket interno ÔåÆ resposta em 30 dias. 
+ÔÇó    P├ígina /dados onde utilizador pode, por email, solicitar: acesso, retifica├º├úo, apagamento, portabilidade.  
+Direitos do titular ÔÇö   implementa├º├úo futura (M├¬s 3+) 
+ÔÇó    Link expl├¡cito para /legal/privacidade ao lado de cada checkbox. 
+newsletter_subscriptions com double opt-in). 
+ÔÇó    Checkbox opcional: ÔÇÿQuero receber a newsletter mensal.ÔÇÖ (se true ÔåÆ cria entrada separada em 
+o Mensana.ÔÇÖ 
+ÔÇó    Checkbox obrigat├│rio: ÔÇÿAceito que o meu email e nome sejam guardados para efeitos de contacto sobre 
+Consentimento em forms 
+ÔÇó    Conclus├úo: N├âO precisas de banner de cookies intrusivo. Apenas link ÔÇÿPol├¡tica de cookiesÔÇÖ no footer. 
+ÔÇó    Plausible: sem cookies. 
+ÔÇó    Cookies pr├│prios essenciais: session (se auth), CSRF. Estes n├úo exigem banner. 
+ÔÇó    Zero cookies de terceiros (sem Google Analytics, sem Facebook Pixel). 
+Estado de cookies do site 
+ 
+23. GDPR, cookie consent e consentimento
+ÔÇó    Dashboard semanal: sources, pages, convers├Áes, dispositivo. Email settings. 
+ÔÇó    Goal 3: form_submit/newsletter ÔÇö  convers├úo soft. 
+ÔÇó    Goal 2: form_submit/design_partner ÔÇö  convers├úo high-intent. 
+ÔÇó    Goal 1: form_submit/contact ÔÇö  convers├úo prim├íria. 
+Goals e dashboards 
+ÔÇó    external_link: para LinkedIn, para email 
+----------------Page (24) Break----------------
+ÔÇó    Setup repo Next.js 14 + TypeScript + Tailwind + shadcn/ui  
+Sprint 0 ┬À Funda├º├Áes (4h) 
+Ordem recomendada para constru├º├úo. Cada sprint ├® auto -contida; no fim, algo funciona em produ├º├úo.  
+ 
+26. Sequ├¬ncia de build (sprint plan para Antigravit y)
+ÔÇó    Ô£ô OG image testada (Facebook Sharing Debugger, LinkedIn Post Inspector)  
+ÔÇó    Ô£ô Plausible a receber eventos  
+ÔÇó    Ô£ô Google Search Console verificado, sitemap submetido  
+ÔÇó    Ô£ô Robots.txt correto 
+ÔÇó    Ô£ô Sitemap gerado 
+SEO e analytics 
+ÔÇó    Ô£ô Frase SNS 24 / SOS Voz Amiga presente em T&C  
+ÔÇó    Ô£ô Contacto DPO indicado (pode ser temporariamente o teu)  
+ÔÇó    Ô£ô Respons├ível pelo tratamento identificado (nome + NIF/NIPC)  
+ÔÇó    Ô£ô Termos e condi├º├Áes revistos  
+ÔÇó    Ô£ô Pol├¡tica de privacidade validada por advogado (ou template GDPR PT adaptado)  
+Legal 
+ÔÇó    Ô£ô Email hello@mensana.pt a funcionar  
+ÔÇó    Ô£ô LinkedIn URL real no footer  
+ÔÇó    Ô£ô [Teu nome] substitu├¡do em manifesto e quote assinada  
+ÔÇó    Ô£ô Todas as datas (Abril 2026, etc.) atualizadas para real  
+ÔÇó    Ô£ô Todo o copy revisto sem  typos (revisor externo ÔÇö  n├úo confies s├│ em ti) 
+Conte├║do 
+ÔÇó    Ô£ô Lighthouse scores atingidos  
+ÔÇó    Ô£ô 404 page custom criada 
+ÔÇó    Ô£ô Emails transacionais testados (n├úo -spam) 
+ÔÇó    Ô£ô Forms testados end-to-end em mobile e desktop 
+ÔÇó    Ô£ô Preview deploy testado 
+ÔÇó    Ô£ô Vari├íveis ambiente em Vercel (n├úo em .env.local)  
+ÔÇó    Ô£ô Supabase projeto em regi├úo EU (Frankfurt)  
+ÔÇó    Ô£ô SPF, DKIM, DMARC configurados (Resend + Google Workspace)  
+ÔÇó    Ô£ô HTTPS ativo (autom├ítico Vercel) 
+ÔÇó    Ô£ô Dom├¡nio mensana.pt registado e apontado a Vercel  
+T├®cnico 
+ 
+25. Pre-launch checklist
+ÔÇó    Imagens em AVIF primeiro, WebP fallback, PNG/JPG ├║ltimo recurso. 
+----------------Page (25) Break----------------
+ÔÇó    Output: LIVE em mensana.pt. 
+ÔÇó    Google Search Console + sitemap submission 
+ÔÇó    DNS final apontado 
+ÔÇó    Lighthouse audit e fixes 
+ÔÇó    Audit acessibilidade (axe DevTools) 
+ÔÇó    Plausible setup com eventos customizados 
+Sprint 5 ┬À Analytics, acessibilidade, launch (4h) 
+ÔÇó    Output: SEO-ready. 
+ÔÇó    Structured data JSON-LD 
+ÔÇó    OG image (Figma ÔåÆ PNG 1200x630) 
+ÔÇó    Sitemap.ts, robots.ts 
+ÔÇó    Metadata completa em todas as p├íginas  
+ÔÇó    Privacidade, Termos, Cookies (MDX)  
+Sprint 4 ┬À P├íginas legais + SEO (4h) 
+ÔÇó    Output: site completo em conte├║do, exceto legal.  
+ÔÇó    /seguranca em MDX 
+ÔÇó    /manifesto em MDX 
+ÔÇó    /design-partners com form espec├¡fico + schema  
+ÔÇó    /para-psicologos (MDX ou TSX, FAQ interativo) 
+Sprint 3 ┬À P├íginas secund├írias (8h) 
+ÔÇó    Output: homepage funcional end-to-end. 
+ÔÇó    Rate limiting via Upstash 
+ÔÇó    Email transacional + confirma├º├úo 
+ÔÇó    API routes contacto e newsletter 
+ÔÇó    Zod schemas + React Hook Form na sec├º├úo 6 (Psic├│logo) e 7 (Newsletter) 
+ÔÇó    Setup Resend (domain verification, API key) 
+ÔÇó    Setup Supabase (projeto, tabelas, RLS) 
+Sprint 2 ┬À Forms e backend (6h) 
+ÔÇó    Output: homepage vis├¡vel, ainda sem forms funcionais. 
+ÔÇó    Mobile-first testado em 3 viewports 
+ÔÇó    Scroll reveal animations 
+ÔÇó    Todos os componentes visuais, sem intera├º├úo de form ainda 
+ÔÇó    Construir sec├º├Áes 1-5 da homepage (hero ÔåÆ estado da constru├º├úo) 
+Sprint 1 ┬À Homepage est├ítica (6h) 
+ÔÇó    Output: URL live, sem conte├║do ainda. 
+ÔÇó    Deploy inicial em Vercel com p├ígina placeholder 
+ÔÇó    Criar layout base (Header, Footer, container) 
+ÔÇó    Configurar fontes, cores, design tokens em Tailwind 
+----------------Page (26) Break----------------
+ 
+O website prova que o Mensana merece ser ouvido.ÔÇØ
+ÔÇ£O website n├úo vende o Mensana. 
+ 
+Princ├¡pio final
+branches do git ÔÇö  um branch por sprint. 
+sprint a sprint, n├úo ÔÇÿconstr├│i-me um siteÔÇÖ. Por sprint, referencia sec├º├Áes espec├¡ficas deste documento. Usa 
+Nota sobre Antigravity: d├í ao agente este documento completo como contexto inicial. Pedidos devem ser 
+Total estimado: 32h (Ôëê 1 semana full-time) 
+----------------Page (27) Break----------------
+
