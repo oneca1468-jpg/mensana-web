@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -19,7 +19,7 @@ export interface CardContent {
 
 export function HowItWorksCard({ content, index }: { content: CardContent, index: number }) {
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
@@ -55,25 +55,25 @@ export function HowItWorksCard({ content, index }: { content: CardContent, index
 
           <div className="mt-6 flex-grow relative">
             <TabsContent value="patient" className="h-full m-0 data-[state=inactive]:hidden focus-visible:outline-none">
-              <motion.div
+              <m.div
                 initial={{ opacity: 0, x: 8 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.2 }}
                 className="h-full"
               >
                 {content.patientMock}
-              </motion.div>
+              </m.div>
             </TabsContent>
             
             <TabsContent value="psychologist" className="h-full m-0 data-[state=inactive]:hidden focus-visible:outline-none">
-              <motion.div
+              <m.div
                 initial={{ opacity: 0, x: 8 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.2 }}
                 className="h-full"
               >
                 {content.psychologistMock}
-              </motion.div>
+              </m.div>
             </TabsContent>
           </div>
         </Tabs>
@@ -91,6 +91,6 @@ export function HowItWorksCard({ content, index }: { content: CardContent, index
           Fundamento clínico: {content.reference}
         </div>
       </div>
-    </motion.div>
+    </m.div>
   );
 }

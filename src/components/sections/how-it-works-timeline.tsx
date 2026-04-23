@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 
 export function HowItWorksTimeline() {
   return (
@@ -15,7 +15,7 @@ export function HowItWorksTimeline() {
         <div className="absolute top-1/2 left-0 right-0 h-[2px] bg-border -translate-y-1/2 z-0" />
 
         {/* Animated Line */}
-        <motion.div 
+        <m.div 
           className="absolute top-1/2 left-0 h-[2px] bg-teal -translate-y-1/2 z-0 origin-left"
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}
@@ -31,19 +31,19 @@ export function HowItWorksTimeline() {
             className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 z-10"
             style={{ left: `${(index + 1) * 25}%` }}
           >
-            <motion.div
+            <m.div
               className="w-4 h-4 rounded-full bg-white border-2 border-teal relative"
               initial={{ scale: 0, opacity: 0 }}
               whileInView={{ scale: 1, opacity: 1 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ delay: 0.3 + index * 0.15, duration: 0.3 }}
             >
-              <motion.div 
+              <m.div 
                 className="absolute inset-0 -m-1 rounded-full bg-teal/20"
                 animate={{ scale: [1, 1.3, 1], opacity: [0, 0.5, 0] }}
                 transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: index * 0.5 }}
               />
-            </motion.div>
+            </m.div>
           </div>
         ))}
 
