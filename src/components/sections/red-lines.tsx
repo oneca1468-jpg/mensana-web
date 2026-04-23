@@ -1,6 +1,6 @@
 "use client";
 
-import { m } from "framer-motion";
+import { m, LazyMotion, domAnimation } from "framer-motion";
 import Link from "next/link";
 import { NoiseOverlay } from "@/components/ui/noise-overlay";
 import { RedLineItem } from "./red-line-item";
@@ -45,7 +45,8 @@ const redLinesData = [
 
 export default function RedLines() {
   return (
-    <section className="w-full relative bg-navy overflow-hidden">
+    <LazyMotion features={domAnimation} strict>
+      <section className="w-full relative bg-navy overflow-hidden">
       <NoiseOverlay />
       
       <div className="relative z-10 px-6 md:px-8 py-24 md:py-32 max-w-4xl mx-auto flex flex-col items-start">
@@ -132,5 +133,6 @@ export default function RedLines() {
         </m.div>
       </div>
     </section>
+    </LazyMotion>
   );
 }
