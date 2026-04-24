@@ -26,31 +26,33 @@ export function HowItWorksCard({ content, index }: { content: CardContent, index
       transition={{ duration: 0.5, delay: index * 0.1, ease: "easeOut" }}
       whileHover={{ scale: 1.01 }}
       className={cn(
-        "flex flex-col bg-white border rounded-[12px] p-8 md:p-10 transition-colors duration-200 group relative overflow-hidden w-full",
+        "h-full flex flex-col bg-white border rounded-[12px] p-8 md:p-10 transition-colors duration-200 group relative overflow-hidden w-full",
         content.highlight 
           ? "border-teal shadow-lg md:col-span-5 col-span-12" 
-          : "border-stone-200 hover:border-teal hover:shadow-sm md:col-span-4 lg:col-span-3 col-span-12 flex-1"
+          : "border-stone-200 hover:border-teal hover:shadow-sm md:col-span-4 lg:col-span-3 col-span-12"
       )}
     >
       <div className="font-serif italic text-5xl text-teal mb-4 leading-none">{content.number}</div>
       <h3 className="font-semibold text-[20px] text-navy mb-3">{content.title}</h3>
       <p className="text-[18px] text-gray-warm leading-[1.5] mb-8">{content.claim}</p>
 
-      <div className="flex-grow flex flex-col min-h-0">
-        <Tabs defaultValue="patient" className="w-full flex-grow flex flex-col">
-          <TabsList className="grid w-full grid-cols-2 bg-cream p-1 rounded-lg shrink-0">
-            <TabsTrigger 
-              value="patient"
-              className="rounded-md data-[state=active]:bg-navy data-[state=active]:text-white text-gray-warm hover:text-navy transition-all"
-            >
-              Vista do paciente
-            </TabsTrigger>
-            <TabsTrigger 
-              value="psychologist"
-              className="rounded-md data-[state=active]:bg-navy data-[state=active]:text-white text-gray-warm hover:text-navy transition-all"
-            >
-              Vista do psicólogo
-            </TabsTrigger>
+        <div className="flex-1 flex flex-col min-h-0">
+          <Tabs defaultValue="patient" className="w-full flex-grow flex flex-col">
+            <TabsList className="grid w-full grid-cols-2 bg-cream p-1 rounded-lg shrink-0">
+              <TabsTrigger 
+                value="patient"
+                aria-label="Vista do paciente"
+                className="rounded-md data-[state=active]:bg-navy data-[state=active]:text-white text-gray-warm hover:text-navy transition-all"
+              >
+                Paciente
+              </TabsTrigger>
+              <TabsTrigger 
+                value="psychologist"
+                aria-label="Vista do psicólogo"
+                className="rounded-md data-[state=active]:bg-navy data-[state=active]:text-white text-gray-warm hover:text-navy transition-all"
+              >
+                Psicólogo
+              </TabsTrigger>
           </TabsList>
 
           <div className="mt-6 flex-grow relative">
@@ -78,19 +80,19 @@ export function HowItWorksCard({ content, index }: { content: CardContent, index
           </div>
         </Tabs>
 
-        <ul className="space-y-3 mt-8 mb-8 pt-6 border-t border-stone-100 shrink-0">
+        <ul className="space-y-3 mt-8 mb-8 shrink-0">
           {content.details.map((detail, i) => (
             <li key={i} className="flex items-start gap-3">
               <Check className="w-4 h-4 text-teal mt-0.5 shrink-0" />
               <span className="text-sm text-gray-warm leading-tight">{detail}</span>
             </li>
           ))}
-        </ul>
+          </ul>
+        </div>
 
-        <div className="text-[12px] italic text-gray-warm mt-auto shrink-0">
+        <div className="text-[12px] italic text-gray-warm mt-auto pt-6 border-t border-stone-200 shrink-0">
           Fundamento clínico: {content.reference}
         </div>
-      </div>
     </m.div>
   );
 }

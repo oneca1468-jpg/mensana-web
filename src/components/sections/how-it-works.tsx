@@ -194,7 +194,7 @@ export default function HowItWorks() {
 
         <HowItWorksTimeline />
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-4 lg:gap-6 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-4 lg:gap-6 w-full items-stretch">
           {cardsContent.map((card, index) => {
             let colClasses = "col-span-1"; // mobile
             if (index === 0) colClasses = "md:col-span-6 lg:col-span-4"; // Card 1
@@ -202,7 +202,7 @@ export default function HowItWorks() {
             if (index === 2) colClasses = "md:col-span-12 lg:col-span-3"; // Card 3
 
             return (
-              <div key={card.id} className={colClasses}>
+              <div key={card.id} className={`${colClasses} h-full`}>
                  <HowItWorksCard content={card} index={index} />
               </div>
             );

@@ -16,7 +16,7 @@ export const contactSchema = z.object({
     message: 'O consentimento de contacto é obrigatório.'
   }),
   consentimentoNewsletter: z.boolean().optional(),
-  website: z.string().max(0).optional(), // Honeypot (must be empty)
+  website: z.string().optional(), // Honeypot (must be empty)
 });
 
 export const newsletterSchema = z.object({
@@ -24,7 +24,7 @@ export const newsletterSchema = z.object({
   consentimentoContacto: z.literal(true, {
     message: 'O consentimento é obrigatório.'
   }),
-  website: z.string().max(0).optional(), // Honeypot (must be empty)
+  website: z.string().optional(), // Honeypot (must be empty)
 });
 
 export const designPartnerSchema = z.object({
@@ -49,7 +49,7 @@ export const designPartnerSchema = z.object({
   consentimentoContacto: z.literal(true, {
     message: 'O consentimento de contacto é obrigatório.'
   }),
-  website: z.string().max(0).optional(), // Honeypot
+  website: z.string().optional(), // Honeypot
 });
 
 export type ContactFormData = z.infer<typeof contactSchema>;

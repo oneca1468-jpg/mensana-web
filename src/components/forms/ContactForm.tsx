@@ -58,12 +58,19 @@ export default function ContactForm() {
 
   if (status === 'success') {
     return (
-      <div className="bg-success/10 border border-success p-6 md:p-8 rounded-xl flex flex-col items-center justify-center text-center gap-4 w-full h-full min-h-[400px]">
+      <div className="bg-success/10 border border-success/20 p-6 md:p-8 rounded-xl flex flex-col items-center justify-center text-center gap-4 w-full h-full min-h-[400px]">
         <div className="w-16 h-16 bg-success text-white rounded-full flex items-center justify-center mb-2">
           <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path></svg>
         </div>
-        <h3 className="text-2xl font-serif text-navy">Mensagem enviada com sucesso!</h3>
-        <p className="text-ink">Obrigado pelo teu interesse e por quereres participar na construção do Mensana. Responder-te-ei num prazo de 48 horas para o email indicado.</p>
+        <h3 className="text-2xl font-serif text-navy">Mensagem enviada.</h3>
+        <p className="text-ink text-lg">Respondemos em 48h úteis.</p>
+        <Button 
+          variant="outline" 
+          className="mt-6 border-stone-200 text-gray-warm hover:text-navy"
+          onClick={() => setStatus('idle')}
+        >
+          Enviar outra mensagem
+        </Button>
       </div>
     );
   }
@@ -72,8 +79,9 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6 w-full bg-white p-6 md:p-10 rounded-xl shadow-sm border border-stone-200">
       
       {/* Honeypot */}
-      <div className="hidden" aria-hidden="true">
-        <input type="text" {...register('website')} tabIndex={-1} autoComplete="off" />
+      <div className="sr-only" aria-hidden="true">
+        <label htmlFor="website">Website</label>
+        <input id="website" type="text" {...register('website')} tabIndex={-1} autoComplete="off" />
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -159,8 +167,8 @@ export default function ContactForm() {
             className="mt-1 w-4 h-4 text-teal focus:ring-teal border-stone-300 rounded"
           />
           <label htmlFor="consentimentoContacto" className="text-sm text-gray-warm leading-snug">
-            Aceito que o meu email e nome sejam guardados estritamente para efeitos de contacto humano sobre o Mensana.{' '}
-            <Link href="/legal/privacidade" className="text-teal hover:underline inline">Consultar Privacidade</Link>.
+            Aceito que o Mensana use o meu email apenas para responder a esta mensagem.{' '}
+            <Link href="/legal/privacidade" className="text-teal hover:underline inline">Ver política de privacidade.</Link>
           </label>
         </div>
         {errors.consentimentoContacto && <span className="text-xs text-danger pl-7">{errors.consentimentoContacto.message}</span>}
@@ -181,6 +189,9 @@ export default function ContactForm() {
       {status === 'error' && (
         <div className="p-3 bg-danger/10 border border-danger/20 rounded-md">
           <p className="text-sm text-danger">{errorMessage}</p>
+          {!errorMessage.includes('escreve direto') && (
+            <p className="text-sm text-danger mt-1">Ou escreve direto para contacto@mensana.pt</p>
+          )}
         </div>
       )}
 
