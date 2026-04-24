@@ -54,8 +54,7 @@ export default function Hero() {
             />
           </div>
           <div className="flex flex-col">
-            {/* TODO: Confirmar apelido do Eduardo */}
-            <span className="font-sans font-medium text-[14px] text-navy">Eduardo [APELIDO-A-CONFIRMAR] · fundador, Mensana</span>
+            <span className="font-sans font-medium text-[14px] text-navy">Eduardo Pereira · fundador, Mensana</span>
             <span className="font-sans text-[13px] text-gray-warm mt-0.5">A falar com psicólogos desde Janeiro 2026. A construir a seguir.</span>
             <a 
               href="https://www.linkedin.com/in/eduardo-mensana/"
