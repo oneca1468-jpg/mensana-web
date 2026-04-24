@@ -3,7 +3,7 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 export default function ContactSection() {
   return (
-    <section className="bg-cream border-t border-stone-200" id="contact-form">
+    <section className="bg-cream border-t border-stone-200" id="contacto">
       <ScrollReveal className="px-6 md:px-8 py-20 md:py-24 max-w-5xl mx-auto flex flex-col lg:flex-row gap-12 lg:gap-16 w-full items-start">
         <div className="flex flex-col gap-6 lg:w-5/12 lg:sticky lg:top-12">
           <div className="inline-flex items-center rounded-full px-3 py-1 text-sm font-medium bg-accent text-teal w-max">
