@@ -43,16 +43,16 @@ export default function Header() {
           <Link href="/para-psicologos" className="font-sans font-medium text-[15px] text-navy/80 hover:text-navy transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm">
             Para psicólogos
           </Link>
-          <Link href="#seguranca" className="font-sans font-medium text-[15px] text-navy/80 hover:text-navy transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm">
+          <Link href="/seguranca" className="font-sans font-medium text-[15px] text-navy/80 hover:text-navy transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm">
             Segurança
           </Link>
-          <Link href="#fundamento" className="font-sans font-medium text-[15px] text-navy/80 hover:text-navy transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm">
+          <Link href="/sobre" className="font-sans font-medium text-[15px] text-navy/80 hover:text-navy transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-cream rounded-sm">
             Sobre
           </Link>
         </nav>
 
         <Link 
-          href="#contacto" 
+          href="/#contacto" 
           className="inline-flex items-center gap-2 border border-navy/20 text-navy hover:bg-navy hover:text-white transition-colors duration-200 rounded-full px-5 py-2 font-sans font-medium text-[14px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-cream"
         >
           <MessageCircle className="w-4 h-4" />
