@@ -47,8 +47,8 @@ export default function Hero() {
         <div className="mt-8 pt-8 border-t border-stone-200 flex flex-row gap-4 items-center w-full max-w-2xl">
           <div className="relative w-12 h-12 rounded-full overflow-hidden border border-stone-200 bg-stone-100 flex-shrink-0">
             <Image 
-              src="/team/founder-placeholder.svg" 
-              alt="Fundador — Eduardo"
+              src="/team/founder.jpg" 
+              alt="Fundador — Eduardo Pereira"
               fill
               className="object-cover"
             />
